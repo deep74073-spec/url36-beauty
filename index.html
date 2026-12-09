@@ -1,37 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore Beauty products at URL36 Shopping.">
-<title>Beauty Shopping | URL36</title>
-<link rel="stylesheet" href="assets/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beauty Products & Skincare Buying Guides | URL36</title>
+  <meta name="description" content="Explore skincare, haircare and beauty product buying guides. Compare features and shop beauty products on Amazon India with URL36.">
+  <link rel="canonical" href="https://beauty.url36.com/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#261b2b">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header>
-<a class="logo" href="index.html">URL36 <span>Beauty</span></a>
-<a href="https://url36.com/">Main Portal</a>
+<header class="topbar">
+  <div class="top-inner">
+    <a class="logo" href="/">URL36 <span>Beauty</span></a>
+    <a class="main-link" href="https://url36.com/">Main Portal</a>
+  </div>
+  <nav class="category-nav">
+    <a href="#skincare">Skincare</a>
+    <a href="#haircare">Haircare</a>
+    <a href="#makeup">Makeup</a>
+    <a href="#products">All Products</a>
+  </nav>
 </header>
+
 <main>
-<section class="hero">
-<p class="tag">URL36 SHOPPING COLLECTION</p>
-<h1>Beauty Shopping</h1>
-<p>Explore our Beauty product collection. Product listings coming soon.</p>
-<input id="search" type="search" placeholder="Search products..." aria-label="Search products">
-</section>
-<section>
-<div class="section-head">
-<h2>Explore Products</h2>
-<span id="count">0 products</span>
-</div>
-<div id="products" class="grid"></div>
-<p id="empty" class="empty">Products will be added soon. Please visit again!</p>
-</section>
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">URL36 BEAUTY COLLECTION</p>
+      <h1>Discover Beauty & Personal Care Products</h1>
+      <p>Explore product guides, compare useful features and find beauty shopping options for your everyday routine.</p>
+      <a class="hero-btn" href="#products">Explore Beauty Products</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">🧴 🌸 💄</div>
+  </section>
+
+  <section class="search-section" id="products">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">BEAUTY SHOPPING</p>
+        <h2>Explore Beauty Products</h2>
+        <p>Search skincare, haircare and makeup buying guides.</p>
+      </div>
+      <span id="count">0 products</span>
+    </div>
+    <input id="search" type="search" placeholder="Search sunscreen, face wash, shampoo..." aria-label="Search beauty products">
+    <div class="filter-row" aria-label="Product categories">
+      <button class="filter active" data-category="All">All</button>
+      <button class="filter" data-category="Skincare">Skincare</button>
+      <button class="filter" data-category="Haircare">Haircare</button>
+      <button class="filter" data-category="Makeup">Makeup</button>
+    </div>
+    <div id="products-grid" class="product-grid"></div>
+    <p id="empty" class="empty" hidden>No matching products found. Try another search.</p>
+    <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. URL36 may earn a commission when you buy through qualifying links, at no additional cost to you.</p>
+  </section>
+
+  <section class="info-section" id="skincare">
+    <div class="info-card">
+      <span>🌿</span>
+      <h2>Skincare Buying Guides</h2>
+      <p>Compare sunscreen, cleansers, moisturizers, serums and lip care. Always check ingredients, suitability and product directions.</p>
+    </div>
+    <div class="info-card" id="haircare">
+      <span>🫧</span>
+      <h2>Haircare Buying Guides</h2>
+      <p>Explore shampoo, conditioner and everyday haircare options. Check hair type recommendations and ingredient information.</p>
+    </div>
+    <div class="info-card" id="makeup">
+      <span>💄</span>
+      <h2>Makeup Buying Guides</h2>
+      <p>Compare makeup products by shade, finish, ingredients, pack size and suitability before choosing.</p>
+    </div>
+  </section>
 </main>
+
 <footer>
-<p>URL36 Shopping — Beauty</p>
-<p>We may earn a commission from qualifying purchases through affiliate links.</p>
-<a href="https://url36.com/">Visit URL36 Main Portal</a>
+  <a class="logo footer-logo" href="/">URL36 <span>Beauty</span></a>
+  <p>As an Amazon Associate I earn from qualifying purchases.</p>
+  <p>Product prices, ratings and availability are determined by Amazon and may change.</p>
+  <a href="https://url36.com/">Visit URL36 Main Portal</a>
+  <p>© 2026 URL36 Beauty. All rights reserved.</p>
 </footer>
 <script src="assets/products.js"></script>
 <script src="assets/app.js"></script>
